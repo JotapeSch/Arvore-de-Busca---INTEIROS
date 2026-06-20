@@ -1,0 +1,8 @@
+# Binários e executáveis
+bin/
+# Arquivos de objeto
+obj/
+# Outros arquivos temporários
+*.log
+*.tmp
+.vscode/
